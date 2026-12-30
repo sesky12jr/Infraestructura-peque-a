@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/37003384/README.md)
 # P0.0-ASIXc2C-G02 · Despliegue de infraestructura
 
 Módulo 0379 · Institut Tecnològic Barcelona · ASIX · Equipo N02
