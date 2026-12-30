@@ -1,1 +1,0 @@
-# Infraestructura-peque-a
